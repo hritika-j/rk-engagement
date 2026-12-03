@@ -67,8 +67,8 @@ sup{font-size:.6em;line-height:0}
 .names .div{width:40cqw;max-width:190px;height:16px;margin:5cqw auto 4cqw}
 .names .d{font:500 min(5.6cqw,26px)/1.4 "Cormorant Garamond",serif;color:var(--ink);letter-spacing:.04em}
 .names .v{font:italic 500 min(5.4cqw,25px)/1.4 "Cormorant Garamond",serif;color:var(--soft)}
-#scroll{position:absolute;left:0;right:0;bottom:max(20px,env(safe-area-inset-bottom));text-align:center;color:#fff;font:600 11px/1 Cinzel,serif;letter-spacing:.35em;text-shadow:0 1px 6px rgba(0,0,0,.6)}
-#scroll::after{content:"";display:block;width:1px;height:26px;margin:8px auto 0;background:linear-gradient(#fff,transparent)}
+#scroll{position:absolute;left:56%;bottom:7.6%;transform:translateX(-50%);white-space:nowrap;text-align:center;color:#5d6270;font:600 12px/1 Cinzel,serif;letter-spacing:.35em;padding-left:.35em;text-shadow:0 0 6px rgba(255,255,255,.9),0 0 2px #fff}
+
 
 /* ---------- 2. invitation card ---------- */
 .inv{background:linear-gradient(#f1e8db,#f3eadf 40%,#dcd5cf)}
@@ -197,6 +197,7 @@ footer img{width:110px;margin:26px auto 0;filter:brightness(1.25)}
   <div id="hw">
     <img id="himg" src="a/hero.webp" alt="Palace courtyard with fountain and parrots">
     <div class="fb bird" style="--n:15;animation:fb 1s steps(14) infinite alternate,drift 6s ease-in-out infinite;background-image:url(a/s/p1.webp);left:5.66%;top:13.94%;width:26.42%;aspect-ratio:280/170"></div>
+    <div id="scroll">Scroll</div>
     <div class="fb bird" style="--n:15;animation:fb 1.1s steps(14) infinite alternate,drift 7s ease-in-out -3s infinite;background-image:url(a/s/p2.webp);left:66.98%;top:66.91%;width:25.47%;aspect-ratio:270/250"></div>
   </div>
   <div class="names" id="names">
@@ -205,7 +206,6 @@ footer img{width:110px;margin:26px auto 0;filter:brightness(1.25)}
     <p class="n">Krishaba</p>
     <svg class="div"><use href="#orn"/></svg>
   </div>
-  <div id="scroll">Scroll</div>
 </section>
 
 <!-- 2. Invitation -->
